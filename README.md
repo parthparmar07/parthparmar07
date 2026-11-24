@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="./assets/hero.svg?v=2" alt="Parth Parmar — AI Systems Engineer" width="100%"/>
+  <img src="./assets/hero.svg?v=3" alt="Parth Parmar — AI Systems Engineer" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="./assets/about-life.svg?v=2" alt="What I build and where I'm building" width="100%"/>
+  <img src="./assets/about-life.svg?v=3" alt="What I build and where I'm building" width="100%"/>
 </p>
 
 <p align="center">

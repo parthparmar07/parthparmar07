@@ -127,7 +127,7 @@ def hero():
   <circle class="pulse" cx="72" cy="423" r="5" fill="{ACC}"/><circle cx="72" cy="423" r="5" fill="{ACC}"/>
   <text x="86" y="428" fill="{ACC}" letter-spacing="2">OPEN TO WORK</text>
   <text x="230" y="428">India</text><text x="290" y="428" fill="{BORDER}">/</text>
-  <text x="310" y="428">Tech Lead @ Vocacity</text><text x="492" y="428" fill="{BORDER}">/</text>
+  <text x="310" y="428">CTO @ Datalis</text><text x="492" y="428" fill="{BORDER}">/</text>
   <text x="512" y="428">parthparmarr.netlify.app</text>
 </g>"""
     svg("hero.svg", 1200, 460, css, body, p)
@@ -140,12 +140,12 @@ def about():
             ("02", "Agentic RAG systems", "Retrieval, tools &amp; multi-agent orchestration"),
             ("03", "LLM platforms", "FastAPI services, evals, routing, cost control"),
             ("04", "Full-stack product", "React / Next.js front ends that ship")]
-    slides = [("NOW", "Mar 2025 → Present", "Vocacity", "Tech Team Lead · Voice AI",
-               ["10,000+ automated calls / month", "&lt;500ms voice latency", "Team of 5 engineers"]),
+    slides = [("NOW", "Apr 2025 → Present", "Deku Finance", "Co-Founder & CTO · Datalis",
+               ["GST + double-entry books for SMEs", "18 guided workflows, no login", "417 automated tests"]),
               ("NOW", "Feb 2026 → Present", "DevHub", "Founder's Office · Growth",
                ["Community scaled to 1,600+ members", "Mumbai Tech Week – AI Festival 2026", "Buildverse technical lead"]),
-              ("PREVIOUSLY", "Apr 2026 → Jul 2026", "Ventura Securities", "AI/ML Intern · Financial Systems",
-               ["60–70% less manual analysis time", "Financial ML models on market data", "Automated reporting pipelines"])]
+              ("PREVIOUSLY", "Mar 2025 → Nov 2026", "Vocacity", "Tech Team Lead · Voice AI",
+               ["10,000+ automated calls / month", "&lt;500ms voice latency", "Team of 5 engineers"])]
     cap_svg = "".join(f"""<g class="fade" style="animation-delay:{.15*i:.2f}s">
   <text class="m" x="64" y="{150+i*64}" font-size="13" fill="{ACC}">{n}</text>
   <text class="s" x="104" y="{150+i*64}" font-size="22" fill="{FG}">{t}</text>
