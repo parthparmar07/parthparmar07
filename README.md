@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/id-dashboard.svg?v=2" alt="ID card and verified metrics" width="100%"/>
+  <img src="./assets/id-dashboard.svg?v=20261203" alt="ID card and verified metrics" width="100%"/>
 </p>
 
 <p align="center">
@@ -21,12 +21,7 @@
 ## `SYSTEM METRICS`
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=parthparmar07&theme=github-compact&hide_border=true&area=true&bg_color=0A0A0A&color=b4b4bd&line=10b981&point=ffffff&area_color=10b981&radius=16" width="100%"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=parthparmar07&show_icons=true&hide_border=true&border_radius=16&bg_color=0A0A0A&title_color=ffffff&icon_color=10b981&text_color=b4b4bd&count_private=true&include_all_commits=true" width="49%"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=parthparmar07&hide_border=true&border_radius=16&background=0A0A0A&stroke=27272a&ring=10b981&fire=10b981&currStreakLabel=ffffff&sideLabels=b4b4bd&currStreakNum=ffffff&sideNums=ffffff&dates=b4b4bd" width="49%"/>
+  <img src="./assets/metrics.svg?v=20261203" alt="GitHub metrics: contributions, active days, streak, public repositories" width="100%"/>
 </p>
 
 <p align="center">

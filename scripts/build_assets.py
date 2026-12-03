@@ -416,9 +416,53 @@ def connect():
     svg("connect.svg", 1200, 400, css, body, p)
 
 
+# ---------------------------------------------------------------- live GitHub numbers
+def contribution_days():
+    """{date: count} for the last 12 months from the profile graph, so private-repo work counts like on the overview."""
+    import datetime
+    today = datetime.date.today()
+    html = get(f"https://github.com/users/parthparmar07/contributions?from={today - datetime.timedelta(days=364)}&to={today}").decode()
+    cells = dict((i, d) for d, i in re.findall(r'data-date="([\d-]+)" id="([^"]+)"', html))
+    days = {cells[i]: 0 if n == "No" else int(n) for i, n in re.findall(r'for="([^"]+)"[^>]*>\s*(No|\d+) contributions? on', html) if i in cells}
+    assert days, "contribution graph not found; GitHub markup changed"
+    return days
+
+
+def streak(days):
+    import datetime
+    d = datetime.date.today()
+    if not days.get(str(d)):  # today may still be empty
+        d -= datetime.timedelta(days=1)
+    n = 0
+    while days.get(str(d)):
+        n, d = n + 1, d - datetime.timedelta(days=1)
+    return n
+
+
+# ---------------------------------------------------------------- metrics
+def metrics(gh):
+    p = "mt"
+    tiles = [(f"{gh['contributions']:,}", "contributions", "last 12 months"),
+             (str(gh["active_days"]), "active days", "last 12 months"),
+             (str(gh["streak"]), "day streak", "current"),
+             (str(gh["public_repos"]), "public repositories", "GitHub")]
+    t_svg = ""
+    for i, (v, l, src) in enumerate(tiles):
+        x = 42 + i * 284
+        t_svg += f"""<g>
+  <rect x="{x}" y="40" width="264" height="140" rx="16" fill="{BG2}" stroke="{BORDER}"/>
+  <text class="d" x="{x+24}" y="98" font-size="44" letter-spacing="-1" fill="{FG}">{v}</text>
+  <text class="s" x="{x+24}" y="128" font-size="15" fill="{FG2}">{l}</text>
+  <text class="m" x="{x+24}" y="156" font-size="11" fill="{ACC}">{src} · {gh['date']}</text></g>"""
+    svg("metrics.svg", 1200, 220, "", t_svg, p)
+
+
 if __name__ == "__main__":
     import datetime, json
     u = json.loads(get("https://api.github.com/users/parthparmar07"))
+    days = contribution_days()
     gh = {"public_repos": u["public_repos"], "followers": u["followers"],
+          "contributions": sum(days.values()), "active_days": sum(1 for v in days.values() if v), "streak": streak(days),
           "date": datetime.date.today().strftime("%b %Y")}
-    hero(); about(); stack(); id_dashboard(gh); achievements(); connect()
+    hero(); about(); stack(); id_dashboard(gh); achievements(); connect(); metrics(gh)
+    print({k: gh[k] for k in ("public_repos", "contributions", "active_days", "streak")})
