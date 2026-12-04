@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/id-dashboard.svg?v=20261203" alt="ID card and verified metrics" width="100%"/>
+  <img src="./assets/id-dashboard.svg?v=20261204" alt="ID card and verified metrics" width="100%"/>
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 ## `SYSTEM METRICS`
 
 <p align="center">
-  <img src="./assets/metrics.svg?v=20261203" alt="GitHub metrics: contributions, active days, streak, public repositories" width="100%"/>
+  <img src="./assets/metrics.svg?v=20261204" alt="GitHub metrics: contributions, active days, streak, public repositories" width="100%"/>
 </p>
 
 <p align="center">
